@@ -1,0 +1,9 @@
+<!-- Minimal Circled-P mark for purnesh.dive. The foil shader uses only the alpha channel. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="104" android:viewportHeight="104">
+    <path android:fillColor="#FFFFFF" android:fillType="evenOdd"
+        android:pathData="M52,7 A45,45 0 1,1 51.99,7 Z M52,14 A38,38 0 1,0 52.01,14 Z" />
+    <path android:fillColor="#FFFFFF" android:fillType="evenOdd"
+        android:pathData="M37,28 H56 A14,14 0 0,1 56,56 H45 V76 H37 Z M45,35 V49 H55 A7,7 0 0,0 55,35 Z" />
+</vector>
